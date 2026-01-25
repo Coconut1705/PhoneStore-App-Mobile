@@ -1,6 +1,6 @@
-# nguyen_phu_dat_app_ban_dien_thoai
+# app_ban_dien_thoai
 
-A new Flutter project.
+How to use
 
 ## Getting Started
 
