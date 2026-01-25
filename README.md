@@ -14,3 +14,12 @@ Cài các công cụ sau:
 Kiểm tra Flutter đã sẵn sàng:
 ```bash
 flutter doctor
+
+## 2) Tải project về máy
+Cách A: Clone bằng Git
+- git clone <link-repo-cua-ban>
+- cd app_ban_dien_thoai
+
+Cách B: Download ZIP
+- Vào repo → Code → Download ZIP
+- Giải nén ra, mở thư mục app_ban_dien_thoai
