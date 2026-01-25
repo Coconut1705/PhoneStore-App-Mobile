@@ -1,16 +1,16 @@
 # app_ban_dien_thoai
 
-How to use
+Ứng dụng Flutter (Frontend).
 
-## Getting Started
+## 1) Yêu cầu trước khi cài (Prerequisites)
 
-This project is a starting point for a Flutter application.
+Cài các công cụ sau:
 
-A few resources to get you started if this is your first Flutter project:
+- **Git** (để clone repo)  
+- **Flutter SDK** (khuyến nghị bản stable mới)
+- **Android Studio** (hoặc VS Code) + **Android SDK**
+- (Nếu chạy iOS) **macOS + Xcode**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Kiểm tra Flutter đã sẵn sàng:
+```bash
+flutter doctor
